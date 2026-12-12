@@ -1,4 +1,4 @@
-# Seu Roberto indica — versão final
+# Lorena Achadinhos — versão final
 
 Todos os arquivos deste projeto ficam na mesma pasta para facilitar o envio ao GitHub Pages.
 
